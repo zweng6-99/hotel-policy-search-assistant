@@ -1,0 +1,142 @@
+[
+  {
+    "id": "harbor-arrival",
+    "hotel": "harbor",
+    "title": "Late check-in",
+    "text": "Guests arriving after midnight should call the front desk before 11 p.m. to hold their reservation.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-checkout",
+    "hotel": "harbor",
+    "title": "Checkout",
+    "text": "Checkout is at noon. Late checkout depends on availability.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-parking",
+    "hotel": "harbor",
+    "title": "Garage parking",
+    "text": "Overnight self-parking costs $24 per vehicle.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-pets",
+    "hotel": "harbor",
+    "title": "Pets",
+    "text": "Dogs are permitted for a one-time cleaning fee of $50.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-cancel",
+    "hotel": "harbor",
+    "title": "Cancellation",
+    "text": "Cancel at least 48 hours before arrival to avoid a one-night charge.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-wifi",
+    "hotel": "harbor",
+    "title": "Internet",
+    "text": "Complimentary Wi-Fi is available throughout the property.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-smoking",
+    "hotel": "harbor",
+    "title": "Smoking",
+    "text": "Smoking is prohibited in guest rooms and common areas.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-breakfast",
+    "hotel": "harbor",
+    "title": "Breakfast",
+    "text": "Breakfast is served from 7 to 10 a.m. and is sold separately.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-deposit",
+    "hotel": "harbor",
+    "title": "Incidental deposit",
+    "text": "At check-in the front desk places a $75 temporary hold on your card.",
+    "source_url": null
+  },
+  {
+    "id": "harbor-bags",
+    "hotel": "harbor",
+    "title": "Luggage storage",
+    "text": "The front desk stores bags at no charge on arrival or departure day.",
+    "source_url": null
+  },
+  {
+    "id": "garden-arrival",
+    "hotel": "garden",
+    "title": "Late check-in",
+    "text": "The front desk is staffed 24 hours. Call ahead if you plan to arrive after midnight.",
+    "source_url": null
+  },
+  {
+    "id": "garden-checkout",
+    "hotel": "garden",
+    "title": "Checkout",
+    "text": "Rooms must be vacated by 11 a.m. Ask the front desk about late checkout.",
+    "source_url": null
+  },
+  {
+    "id": "garden-parking",
+    "hotel": "garden",
+    "title": "Outdoor parking",
+    "text": "Free self-parking is available on a first-come, first-served basis.",
+    "source_url": null
+  },
+  {
+    "id": "garden-pets",
+    "hotel": "garden",
+    "title": "Pets",
+    "text": "Pets are not permitted. Service animals are welcome.",
+    "source_url": null
+  },
+  {
+    "id": "garden-cancel",
+    "hotel": "garden",
+    "title": "Cancellation",
+    "text": "Flexible bookings can be canceled until 6 p.m. on the day before arrival.",
+    "source_url": null
+  },
+  {
+    "id": "garden-wifi",
+    "hotel": "garden",
+    "title": "Internet",
+    "text": "Free Wi-Fi is included in all guest rooms.",
+    "source_url": null
+  },
+  {
+    "id": "garden-smoking",
+    "hotel": "garden",
+    "title": "Smoking",
+    "text": "Outdoor smoking is allowed only in the marked area.",
+    "source_url": null
+  },
+  {
+    "id": "garden-breakfast",
+    "hotel": "garden",
+    "title": "Breakfast",
+    "text": "A complimentary continental breakfast is served from 6:30 to 9:30 a.m.",
+    "source_url": null
+  },
+  {
+    "id": "garden-deposit",
+    "hotel": "garden",
+    "title": "Incidental deposit",
+    "text": "A $100 temporary card authorization is required at check-in.",
+    "source_url": null
+  },
+  {
+    "id": "garden-bags",
+    "hotel": "garden",
+    "title": "Luggage storage",
+    "text": "Ask reception whether luggage storage is available before check-in.",
+    "source_url": null
+  }
+]

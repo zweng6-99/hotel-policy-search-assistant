@@ -1,0 +1,72 @@
+[
+  {
+    "hotel": "harbor",
+    "question": "Can I check in after midnight?",
+    "relevant_ids": [
+      "harbor-arrival"
+    ]
+  },
+  {
+    "hotel": "harbor",
+    "question": "How much is overnight parking?",
+    "relevant_ids": [
+      "harbor-parking"
+    ]
+  },
+  {
+    "hotel": "harbor",
+    "question": "How many hours before arrival can I cancel?",
+    "relevant_ids": [
+      "harbor-cancel"
+    ]
+  },
+  {
+    "hotel": "harbor",
+    "question": "Can I leave my bags at the front desk?",
+    "relevant_ids": [
+      "harbor-bags"
+    ]
+  },
+  {
+    "hotel": "harbor",
+    "question": "Is there a charge for bringing a puppy?",
+    "relevant_ids": [
+      "harbor-pets"
+    ]
+  },
+  {
+    "hotel": "garden",
+    "question": "What time is checkout?",
+    "relevant_ids": [
+      "garden-checkout"
+    ]
+  },
+  {
+    "hotel": "garden",
+    "question": "Is breakfast included?",
+    "relevant_ids": [
+      "garden-breakfast"
+    ]
+  },
+  {
+    "hotel": "garden",
+    "question": "Can I bring my dog?",
+    "relevant_ids": [
+      "garden-pets"
+    ]
+  },
+  {
+    "hotel": "garden",
+    "question": "Will you put a temporary hold on my card?",
+    "relevant_ids": [
+      "garden-deposit"
+    ]
+  },
+  {
+    "hotel": "garden",
+    "question": "Can I smoke outside?",
+    "relevant_ids": [
+      "garden-smoking"
+    ]
+  }
+]
