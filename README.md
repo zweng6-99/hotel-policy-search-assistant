@@ -2,6 +2,9 @@
 
 Hotel guests can enter a question and retrieve up to three policy passages for a selected property. This prototype compares keyword overlap with TF-IDF cosine similarity. It runs offline and uses only the Python standard library.
 
+[Watch the 2-minute software demo on Illinois Media Space](https://mediaspace.illinois.edu/media/t/1_p51e5umt)
+
+
 ## Start on macOS
 
 Double-click Start.command in Finder. Python 3 is required. Keep the terminal window open while using the site.
